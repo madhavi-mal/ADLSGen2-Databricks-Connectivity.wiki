@@ -24,5 +24,22 @@ We will focus on authenticating to ADLS Gen 2 storage from Azure databricks clus
 > 3. If you enable the hierarchical namespace there is no interoperability of data or operations between Azure Blob storage and Azure Data Lake Storage Gen2 REST APIs.
 > 
 
+[Security Requirements](https://docs.microsoft.com/en-us/azure/databricks/data/data-sources/azure/adls-passthrough#security-requirements)
+
+[Cluster requirements](https://docs.microsoft.com/en-us/azure/databricks/data/data-sources/azure/adls-passthrough#cluster-requirements)
+
+![](https://github.com/madhavi-mal/ADLSGen2-Databricks-Connectivity/blob/master/adls-credential-passthrough.png)
+
+[Enable Azure Data Lake Storage credential passthrough for a high-concurrency cluster](https://docs.microsoft.com/en-us/azure/databricks/data/data-sources/azure/adls-passthrough#enable-azure-data-lake-storage-credential-passthrough-for-a-high-concurrency-cluster)
+
+spark.read.csv("abfss://<my-file-system-name>@<my-storage-account-name>.dfs.core.windows.net/MyData.csv").collect()
+
+Enable Azure Data Lake Storage credential passthrough for a standard cluster
+
+![](https://github.com/madhavi-mal/ADLSGen2-Databricks-Connectivity/blob/master/credential-passthrough-single.png)
+
+
+
+
 
 
